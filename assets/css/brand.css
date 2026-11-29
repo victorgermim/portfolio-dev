@@ -1,0 +1,8 @@
+/* Gerado por tools/build.mjs a partir de BRAND.colors (assets/js/data.pt.js).
+   Não editar à mão: mude as cores lá e rode o build. */
+:root{
+  --a:     #7c5cff;
+  --a-hi:  #9c84ff;
+  --a-lo:  #5b3df0;
+  --a-rgb: 124,92,255;
+}

@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--
+  Esta página é um MODELO preenchido pelo build. Os blocos marcados com
+  "build:nome" são reescritos por `node tools/build.mjs` a partir de
+  assets/js/data.pt.js: edite os dados lá, não aqui. O que está fora dos
+  marcadores é layout fixo.
+-->
+<!--build:head-->
+<title>Seu Nome — Desenvolvedor Web e Designer</title>
+<meta name="description" content="Desenvolvedor Web e Designer em Cidade Exemplo. Construindo produtos digitais, uma linha de código por vez.">
+<meta name="author" content="Seu Nome Completo">
+<meta name="theme-color" content="#08090b">
+<link rel="canonical" href="https://exemplo.com/pt/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Seu Nome">
+<meta property="og:title" content="Seu Nome — Desenvolvedor Web e Designer">
+<meta property="og:description" content="Desenvolvedor Web e Designer em Cidade Exemplo. Construindo produtos digitais, uma linha de código por vez.">
+<meta property="og:url" content="https://exemplo.com/pt/">
+<meta property="og:image" content="https://exemplo.com/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Seu Nome — Dev &amp; Designer">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Raiz-relativo de propósito: abrir um projeto troca a URL por pushState e
+     o navegador reavalia o href do ícone. -->
+<link rel="icon" href="/assets/img/logo.svg">
+<link rel="apple-touch-icon" href="/assets/img/logo.svg">
+<!--/build:head-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/brand.css">
+
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" } }
+</script>
+<!--build:jsonld-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Seu Nome Completo",
+  "alternateName": "Seu Nome",
+  "url": "https://exemplo.com/pt/",
+  "image": "https://exemplo.com/assets/img/logo.svg",
+  "jobTitle": "Desenvolvedor Web e Designer",
+  "email": "mailto:contato@exemplo.com",
+  "telephone": "+55-11-90000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cidade Exemplo",
+    "addressRegion": "UF",
+    "addressCountry": "BR"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/seu-perfil",
+    "https://github.com/seu-usuario"
+  ],
+  "knowsLanguage": [
+    "pt-BR",
+    "en"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Portfólio de projetos de Seu Nome",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Loja Exemplo",
+      "url": "https://exemplo.com/pt/projetos/loja-exemplo/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Painel Exemplo",
+      "url": "https://exemplo.com/pt/projetos/painel-exemplo/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Marca Exemplo",
+      "url": "https://exemplo.com/pt/projetos/marca-exemplo/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Seu Nome — Portfólio",
+  "url": "https://exemplo.com/pt/",
+  "inLanguage": "pt-BR",
+  "publisher": {
+    "@type": "Person",
+    "name": "Seu Nome Completo",
+    "url": "https://exemplo.com/pt/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Seu Nome — Desenvolvedor Web e Designer",
+  "url": "https://exemplo.com/pt/",
+  "image": "https://exemplo.com/assets/img/og-card.png",
+  "telephone": "+55-11-90000-0000",
+  "email": "contato@exemplo.com",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Cidade Exemplo"
+    },
+    {
+      "@type": "Country",
+      "name": "Brasil"
+    }
+  ],
+  "availableLanguage": [
+    "pt-BR",
+    "en"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cidade Exemplo",
+    "addressRegion": "UF",
+    "addressCountry": "BR"
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Seu Nome Completo"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Serviços",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Sites e Landing Pages",
+          "description": "Sites institucionais e páginas de conversão construídos do zero, rápidos, responsivos e prontos para ranquear."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Sistemas e Integrações",
+          "description": "Aplicações web, APIs e automações que conectam o site ao que já roda dentro da empresa."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Identidade Visual e UI",
+          "description": "Marca, sistema visual e interface desenhados juntos, para o site parecer a mesma empresa do cartão de visita."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "SEO e Performance",
+          "description": "Diagnóstico técnico e otimização para o site carregar rápido e aparecer para quem está procurando."
+        }
+      }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto custa um site com você?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende do escopo, e o preço é fechado antes de começar — nada de orçamento por hora que surpreende no fim. Uma landing page, um site institucional com blog e um sistema web têm faixas diferentes, definidas depois de uma conversa de descoberta. Conte o que a sua empresa faz e eu respondo com um número e um prazo, sem compromisso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é o prazo médio de entrega?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uma landing page leva de uma a duas semanas. Um site institucional completo, de três a cinco semanas. Sistemas e integrações variam conforme o que precisa ser conectado. O prazo é acordado na proposta e acompanhado por etapas — descoberta, design, desenvolvimento e lançamento."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Você atende remotamente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Atendo remotamente em todo o Brasil e no exterior, com reuniões por vídeo, entregas versionadas e acompanhamento por e-mail ou mensagem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que exatamente está incluso na entrega?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Design da interface com protótipo navegável, desenvolvimento do site, SEO técnico, otimização de performance, publicação no ar e acompanhamento pós-lançamento. Como design e código ficam com a mesma pessoa, você não precisa mediar uma conversa entre designer e programador."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Você faz manutenção depois que o site entra no ar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Faço. Depois do lançamento existe acompanhamento para ajustes, e manutenção contínua pode ser contratada à parte. O código é entregue versionado em Git, então outro desenvolvedor consegue continuar o trabalho quando você quiser."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais tecnologias você usa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No front-end, React, Next.js, Vue.js, TypeScript e Tailwind CSS, além de HTML, CSS e JavaScript puros quando o projeto pede um site leve. No back-end, Node.js, PHP e PostgreSQL. Em design, Figma, Photoshop e Illustrator. A escolha vem do problema, não da moda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O site vai aparecer no Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SEO técnico entra desde a primeira linha de código: HTML semântico, dados estruturados, imagens otimizadas, Core Web Vitals e arquitetura de conteúdo. Isso cria a base para ranquear. A posição também depende de concorrência e de conteúdo publicado ao longo do tempo, por isso não prometo primeira página."
+      }
+    }
+  ]
+}
+</script>
+<!--/build:jsonld-->
+</head>
+
+<body>
+
+<!-- ───────────────────────── Preloader ───────────────────────── -->
+<div class="preloader" id="preloader" role="status" aria-live="polite">
+  <div class="preloader__inner">
+    <div class="preloader__mark" aria-hidden="true"><!--build:mark--><span>S</span><span>N</span><!--/build:mark--></div>
+    <p class="preloader__label">Construindo o universo<span class="dots"><i>.</i><i>.</i><i>.</i></span></p>
+    <div class="preloader__bar"><i id="preloaderBar"></i></div>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"><i></i></div>
+<div class="scrollbar" aria-hidden="true"><i id="scrollProgress"></i></div>
+<a class="skip-link" href="#projetos">Pular para os projetos</a>
+
+<!-- ───────────────────────── Navegação ───────────────────────── -->
+<header class="nav" id="nav">
+  <!--build:brand--><a class="nav__brand" href="#inicio" aria-label="Seu Nome, ir para o início">
+    <span class="nav__logo" aria-hidden="true">SN</span>
+    <span class="nav__name">Seu&nbsp;Nome<em>Dev &amp; Designer</em></span>
+  </a><!--/build:brand-->
+
+  <nav class="nav__links" aria-label="Navegação principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#stack">Stack</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+
+  <div class="nav__actions">
+    <a class="btn btn--sm btn--primary magnetic" href="#contato">Fazer um orçamento</a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobilemenu" id="mobileMenu" inert>
+  <nav aria-label="Navegação mobile">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#processo">Processo</a>
+    <a href="#stack">Stack</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#perguntas">Perguntas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <div class="mobilemenu__foot">
+    <a class="btn btn--primary" href="#contato">Fazer um orçamento</a>
+  </div>
+</div>
+
+<main>
+
+<!-- ───────────────────────── Hero ───────────────────────── -->
+<section class="hero" id="inicio">
+  <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__content"><!--build:hero-->
+    <p class="hero__eyebrow reveal"><i aria-hidden="true"></i> Disponível para novos projetos</p>
+    <h1 class="hero__title reveal">
+      <span class="line">Eu construo o site</span>
+      <span class="line">que faz o seu cliente <em>decidir</em>.</span>
+    </h1>
+    <p class="hero__lead reveal">Sou <strong>Seu Nome</strong>, desenvolvedor web e designer. Uno código limpo, identidade visual e SEO técnico para transformar uma ideia em um produto que funciona na tela — e converte fora dela.</p>
+    <div class="hero__cta reveal">
+      <a class="btn btn--primary magnetic" href="#projetos">
+        Ver os projetos
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+      </a>
+      <a class="btn btn--ghost magnetic" href="#contato">Falar comigo</a>
+    </div>
+
+    <dl class="hero__stats reveal">
+      <div><dt>10+</dt><dd>projetos entregues</dd></div>
+      <div><dt>5</dt><dd>anos entre código e design</dd></div>
+      <div><dt>2</dt><dd>idiomas no atendimento</dd></div>
+    </dl>
+  <!--/build:hero--></div>
+
+  <div class="hero__scroll" aria-hidden="true"><span>scroll</span><i></i></div>
+</section>
+
+<!-- ───────────────────────── Sobre ───────────────────────── -->
+<section class="section" id="sobre">
+  <div class="wrap">
+    <!--build:about-->
+    <header class="sechead reveal">
+      <p class="sechead__tag">01 — Sobre</p>
+      <h2 class="sechead__title">O profissional híbrido que o seu projeto precisava contratar duas vezes.</h2>
+    </header>
+
+    <div class="about">
+      <div class="about__text reveal">
+        <p class="lead">A maioria dos projetos morre no vão entre quem desenha e quem programa. Eu ocupo esse vão.</p>
+        <p>Comecei pelo design, passei por marketing e hoje trabalho como desenvolvedor full-stack. Esse caminho me deu uma vantagem simples: eu entendo o objetivo de negócio antes de abrir o editor de layout, e entendo a consequência técnica antes de aprovar uma tela.</p>
+        <p>Na prática, isso significa um único interlocutor do briefing ao deploy — identidade visual, interface, código, performance e busca orgânica tratados como partes da mesma decisão.</p>
+
+        <ul class="about__pills">
+          <li>Graduação em Exemplo — Universidade Exemplo</li>
+          <li>Curso de Front-End — Escola Exemplo</li>
+          <li>Inglês fluente</li>
+          <li>Cidade Exemplo, UF</li>
+        </ul>
+
+      </div>
+
+      <ul class="pillars">
+        <li class="pillar reveal">
+          <span class="pillar__num">01</span>
+          <h3>Código que não vira dívida</h3>
+          <p>Arquitetura limpa, componentes reaproveitáveis e versionamento. O próximo desenvolvedor entende — mesmo que não seja eu.</p>
+        </li>
+        <li class="pillar reveal">
+          <span class="pillar__num">02</span>
+          <h3>Design com intenção</h3>
+          <p>Cada bloco existe para responder a uma objeção ou empurrar para uma ação. Bonito é consequência, não objetivo.</p>
+        </li>
+        <li class="pillar reveal">
+          <span class="pillar__num">03</span>
+          <h3>Performance e busca</h3>
+          <p>Imagens otimizadas, Core Web Vitals e estrutura semântica desde o primeiro commit. Site rápido é site encontrado.</p>
+        </li>
+      </ul>
+    </div>
+    <!--/build:about-->
+  </div>
+</section>
+
+<!-- ───────────────────────── Serviços ───────────────────────── -->
+<section class="section section--alt" id="servicos">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="sechead__tag">02 — Serviços</p>
+      <h2 class="sechead__title">O que eu posso construir para você.</h2>
+      <p class="sechead__sub">Do primeiro rascunho ao site no ar, com uma pessoa só respondendo por tudo.</p>
+    </header>
+    <ul class="services" id="servicesGrid"><!--build:services-->
+  <li class="service reveal">
+    <span class="service__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+    <h3>Sites e Landing Pages</h3>
+    <p>Sites institucionais e páginas de conversão construídos do zero, rápidos, responsivos e prontos para ranquear.</p>
+    <ul><li>Design sob medida</li><li>Responsivo de verdade</li><li>Copy orientada a conversão</li><li>Painel ou CMS opcional</li></ul>
+  </li>
+  <li class="service reveal">
+    <span class="service__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
+    <h3>Sistemas e Integrações</h3>
+    <p>Aplicações web, APIs e automações que conectam o site ao que já roda dentro da empresa.</p>
+    <ul><li>APIs REST</li><li>Integrações com CRM e ERP</li><li>Automações e disparos</li><li>Painéis e dashboards</li></ul>
+  </li>
+  <li class="service reveal">
+    <span class="service__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.9 1.8-1.8 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.8 1.8-1.8H16a5 5 0 0 0 5-5c0-3.9-4-7-9-7Z"/><circle cx="7.5" cy="11.5" r="1"/><circle cx="11" cy="7.5" r="1"/><circle cx="15.5" cy="9" r="1"/></svg></span>
+    <h3>Identidade Visual e UI</h3>
+    <p>Marca, sistema visual e interface desenhados juntos, para o site parecer a mesma empresa do cartão de visita.</p>
+    <ul><li>Logotipo e manual de marca</li><li>Design system</li><li>Peças para redes sociais</li><li>Protótipo navegável</li></ul>
+  </li>
+  <li class="service reveal">
+    <span class="service__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2c.9-.9.9-2.3 0-3.2a2.2 2.2 0 0 0-3 .2Z"/><path d="M14.5 13.5 10 9s1-5 5.5-6.5C20 1 21.5 2.5 21.5 2.5S23 4 21.5 8.5 14.5 13.5 14.5 13.5Z"/><path d="m10 9-4 1-2 3 4 .5m6 0 .5 4 3-2 1-4"/></svg></span>
+    <h3>SEO e Performance</h3>
+    <p>Diagnóstico técnico e otimização para o site carregar rápido e aparecer para quem está procurando.</p>
+    <ul><li>Auditoria técnica de SEO</li><li>Core Web Vitals</li><li>Estrutura de conteúdo</li><li>Analytics e eventos</li></ul>
+  </li><!--/build:services--></ul>
+
+    <div class="banner reveal">
+      <div>
+        <h3>Não sabe por onde começar?</h3>
+        <p>Me conte o que a sua empresa faz. Eu respondo com um caminho possível — sem compromisso e sem enrolação.</p>
+      </div>
+      <a class="btn btn--primary magnetic" href="#contato">Começar uma conversa</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── Projetos ───────────────────────── -->
+<section class="section section--work" id="projetos">
+  <div class="wrap">
+    <header class="sechead sechead--row reveal">
+      <div>
+        <p class="sechead__tag">03 — Projetos</p>
+        <h2 class="sechead__title">Projetos selecionados.</h2>
+        <p class="sechead__sub">Arraste, gire e clique. Cada peça abre os detalhes do projeto.</p>
+      </div>
+
+      <div class="work__controls">
+        <div class="chips" role="tablist" aria-label="Filtrar projetos">
+          <button class="chip is-on" role="tab" aria-selected="true" data-filter="all">Todos</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="web">Web</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="design">Design</button>
+        </div>
+        <div class="viewtoggle" role="group" aria-label="Modo de visualização">
+          <button class="viewtoggle__btn is-on" data-view="orbit" aria-pressed="true" title="Visualização em órbita 3D">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="10" ry="4.5"/></svg>
+            <span>Órbita 3D</span>
+          </button>
+          <button class="viewtoggle__btn" data-view="grid" aria-pressed="false" title="Visualização em grade">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            <span>Grade</span>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- Órbita 3D -->
+  <div class="orbit" id="orbit">
+    <canvas id="orbitCanvas"></canvas>
+    <div class="orbit__hud">
+      <button class="orbit__arrow" id="orbitPrev" aria-label="Projeto anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="orbit__meta" id="orbitMeta">
+        <p class="orbit__kind"></p>
+        <h3 class="orbit__title"></h3>
+        <p class="orbit__summary"></p>
+        <button class="btn btn--primary btn--sm magnetic" id="orbitOpen">Abrir projeto</button>
+      </div>
+      <button class="orbit__arrow" id="orbitNext" aria-label="Próximo projeto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+    <p class="orbit__hint"><span>arraste</span> para girar · <span>clique</span> para abrir</p>
+  </div>
+
+  <!-- Grade acessível (sempre presente no DOM) -->
+  <div class="wrap">
+    <ul class="grid" id="workGrid"><!--build:grid-->
+  <li class="card reveal" data-kind="web">
+    <div class="card__shot">
+      <img src="../assets/img/projetos/loja-exemplo.svg" alt="Captura do projeto Loja Exemplo" loading="lazy" decoding="async" width="760" height="475">
+      <span class="card__tag">Desenvolvimento Web</span>
+      <span class="card__year">2026</span>
+    </div>
+    <span class="card__glow" aria-hidden="true"></span>
+    <div class="card__body">
+      <p class="card__seg">Varejo</p>
+      <h3>Loja Exemplo</h3>
+      <p>Site institucional com catálogo e pedido de orçamento para uma loja fictícia.</p>
+      <ul class="card__stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>SEO Técnico</li></ul>
+    </div>
+    <a class="card__open" href="../pt/projetos/loja-exemplo/" data-slug="loja-exemplo"><span>Abrir detalhes de Loja Exemplo</span></a>
+  </li>
+  <li class="card reveal" data-kind="web">
+    <div class="card__shot">
+      <img src="../assets/img/projetos/painel-exemplo.svg" alt="Captura do projeto Painel Exemplo" loading="lazy" decoding="async" width="760" height="475">
+      <span class="card__tag">Sistema Web</span>
+      <span class="card__year">2025</span>
+    </div>
+    <span class="card__glow" aria-hidden="true"></span>
+    <div class="card__body">
+      <p class="card__seg">Serviços</p>
+      <h3>Painel Exemplo</h3>
+      <p>Aplicação web com área logada, cadastro em etapas e painel de indicadores.</p>
+      <ul class="card__stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
+    </div>
+    <a class="card__open" href="../pt/projetos/painel-exemplo/" data-slug="painel-exemplo"><span>Abrir detalhes de Painel Exemplo</span></a>
+  </li>
+  <li class="card reveal" data-kind="design">
+    <div class="card__shot">
+      <img src="../assets/img/projetos/marca-exemplo.svg" alt="Captura do projeto Marca Exemplo" loading="lazy" decoding="async" width="760" height="475">
+      <span class="card__tag">Design Gráfico</span>
+      <span class="card__year">2025</span>
+    </div>
+    <span class="card__glow" aria-hidden="true"></span>
+    <div class="card__body">
+      <p class="card__seg">Identidade visual</p>
+      <h3>Marca Exemplo</h3>
+      <p>Identidade visual e kit para redes sociais de uma marca fictícia.</p>
+      <ul class="card__stack"><li>Figma</li><li>Illustrator</li><li>Photoshop</li></ul>
+    </div>
+    <a class="card__open" href="../pt/projetos/marca-exemplo/" data-slug="marca-exemplo"><span>Abrir detalhes de Marca Exemplo</span></a>
+  </li><!--/build:grid--></ul>
+  </div>
+</section>
+
+<!-- ───────────────────────── Processo ───────────────────────── -->
+<section class="section" id="processo">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="sechead__tag">04 — Processo</p>
+      <h2 class="sechead__title">Como um projeto acontece comigo.</h2>
+      <p class="sechead__sub">Previsível, documentado e sem surpresa no meio do caminho.</p>
+    </header>
+    <ol class="process" id="processList"><!--build:process-->
+  <li class="step reveal">
+    <span class="step__n">01</span>
+    <h3>Descoberta</h3>
+    <p>Entendo o negócio, o público e a única ação que o site precisa provocar. Sem isso, design vira decoração.</p>
+  </li>
+  <li class="step reveal">
+    <span class="step__n">02</span>
+    <h3>Design</h3>
+    <p>Estrutura, identidade e protótipo navegável. Você aprova vendo, não imaginando.</p>
+  </li>
+  <li class="step reveal">
+    <span class="step__n">03</span>
+    <h3>Desenvolvimento</h3>
+    <p>Código limpo, responsivo e rápido, com SEO técnico e acessibilidade desde a primeira linha.</p>
+  </li>
+  <li class="step reveal">
+    <span class="step__n">04</span>
+    <h3>Lançamento</h3>
+    <p>Publicação, medição, ajustes e acompanhamento. O site entra no ar preparado para evoluir.</p>
+  </li><!--/build:process--></ol>
+  </div>
+</section>
+
+<!-- ───────────────────────── Stack ───────────────────────── -->
+<section class="section section--alt" id="stack">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="sechead__tag">05 — Stack</p>
+      <h2 class="sechead__title">As ferramentas, e o que eu realmente faço com elas.</h2>
+    </header>
+
+    <div class="stack">
+      <div class="stack__sphere reveal" aria-hidden="true">
+        <div class="tagsphere" id="tagSphere"></div>
+      </div>
+      <div class="stack__bars" id="skillGroups"><!--build:skills-->
+  <div class="skillgroup reveal">
+    <h3>Front-End</h3>
+    <ul>
+      
+        <li class="skill">
+          <b>React</b><i>90%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="90"></span></span>
+        </li>
+        <li class="skill">
+          <b>Next.js</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+        <li class="skill">
+          <b>TypeScript</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+        <li class="skill">
+          <b>Vue.js</b><i>75%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="75"></span></span>
+        </li>
+        <li class="skill">
+          <b>Tailwind CSS</b><i>90%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="90"></span></span>
+        </li>
+        <li class="skill">
+          <b>HTML5 / CSS3</b><i>95%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="95"></span></span>
+        </li>
+    </ul>
+  </div>
+  <div class="skillgroup reveal">
+    <h3>Back-End</h3>
+    <ul>
+      
+        <li class="skill">
+          <b>Node.js</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+        <li class="skill">
+          <b>PostgreSQL</b><i>80%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="80"></span></span>
+        </li>
+        <li class="skill">
+          <b>SQL</b><i>80%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="80"></span></span>
+        </li>
+        <li class="skill">
+          <b>PHP</b><i>70%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="70"></span></span>
+        </li>
+        <li class="skill">
+          <b>REST APIs</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+        <li class="skill">
+          <b>Python</b><i>60%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="60"></span></span>
+        </li>
+    </ul>
+  </div>
+  <div class="skillgroup reveal">
+    <h3>Design</h3>
+    <ul>
+      
+        <li class="skill">
+          <b>UI/UX Design</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+        <li class="skill">
+          <b>Figma</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+        <li class="skill">
+          <b>Photoshop</b><i>75%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="75"></span></span>
+        </li>
+        <li class="skill">
+          <b>Illustrator</b><i>70%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="70"></span></span>
+        </li>
+        <li class="skill">
+          <b>Design System</b><i>80%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="80"></span></span>
+        </li>
+        <li class="skill">
+          <b>Prototipagem</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+    </ul>
+  </div>
+  <div class="skillgroup reveal">
+    <h3>Estratégia</h3>
+    <ul>
+      
+        <li class="skill">
+          <b>SEO Técnico</b><i>90%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="90"></span></span>
+        </li>
+        <li class="skill">
+          <b>Google Analytics</b><i>80%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="80"></span></span>
+        </li>
+        <li class="skill">
+          <b>CRO / Testes A/B</b><i>75%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="75"></span></span>
+        </li>
+        <li class="skill">
+          <b>Git / CI-CD</b><i>85%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="85"></span></span>
+        </li>
+        <li class="skill">
+          <b>Acessibilidade</b><i>80%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="80"></span></span>
+        </li>
+        <li class="skill">
+          <b>Copywriting</b><i>70%</i>
+          <span class="skill__track"><span class="skill__fill" data-val="70"></span></span>
+        </li>
+    </ul>
+  </div><!--/build:skills--></div>
+    </div>
+
+    <p class="stack__note reveal"><!--build:stacknote-->Sempre em movimento: hoje aprofundando arquitetura de front-end, WebGL e automações aplicadas a produto.<!--/build:stacknote--></p>
+  </div>
+</section>
+
+<!-- ───────────────────────── Trajetória ───────────────────────── -->
+<section class="section" id="trajetoria">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="sechead__tag">06 — Trajetória</p>
+      <h2 class="sechead__title">Um caminho que passou por marketing, design e engenharia.</h2>
+      <p class="sechead__sub">É por isso que eu consigo conversar com o seu time de vendas e com o seu time técnico no mesmo dia.</p>
+    </header>
+    <ol class="timeline" id="timeline"><!--build:timeline-->
+  <li class="tl reveal">
+    <div class="tl__top">
+      <span class="tl__period">2024 — Hoje</span>
+      <h3>Desenvolvedor Full-Stack</h3>
+      <span class="tl__org">Empresa Exemplo · <em>Cidade Exemplo, UF</em></span>
+    </div>
+    <p>Desenvolvimento de sistemas internos, portais e integrações, unindo front-end dinâmico a APIs no back-end.</p>
+    <ul class="tl__bullets"><li>APIs REST com banco relacional e arquitetura em camadas</li><li>Automações e integrações com serviços de e-mail e mensagens</li><li>Dashboards analíticos e otimização de consultas SQL</li></ul>
+    <ul class="tl__tags"><li>React</li><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li></ul>
+  </li>
+  <li class="tl reveal">
+    <div class="tl__top">
+      <span class="tl__period">2022 — Hoje</span>
+      <h3>Desenvolvedor Front-End e Designer</h3>
+      <span class="tl__org">Autônomo · <em>Remoto</em></span>
+    </div>
+    <p>Criação de sites responsivos ponta a ponta para pequenas e médias empresas de vários segmentos.</p>
+    <ul class="tl__bullets"><li>Tradução de requisitos de negócio em interfaces funcionais</li><li>SEO técnico aplicado desde a estrutura</li><li>Entrega completa: design, código, publicação e acompanhamento</li></ul>
+    <ul class="tl__tags"><li>React</li><li>Vue.js</li><li>TypeScript</li><li>Figma</li></ul>
+  </li>
+  <li class="tl reveal">
+    <div class="tl__top">
+      <span class="tl__period">2020 — 2022</span>
+      <h3>Analista de Marketing Digital</h3>
+      <span class="tl__org">Agência Exemplo · <em>Cidade Exemplo, UF</em></span>
+    </div>
+    <p>Marketing de conteúdo, SEO e otimização de landing pages — a origem do olhar para funil e conversão.</p>
+    <ul class="tl__bullets"><li>Reestruturação de conteúdo para busca orgânica</li><li>Testes A/B em páginas de captura</li></ul>
+    <ul class="tl__tags"><li>SEO</li><li>Google Analytics</li><li>CRO</li></ul>
+  </li><!--/build:timeline--></ol>
+  </div>
+</section>
+
+<!-- ───────────────────────── Perguntas frequentes ───────────────────────── -->
+<section class="section section--alt" id="perguntas">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="sechead__tag">07 — Perguntas</p>
+      <h2 class="sechead__title">O que me perguntam antes de fechar.</h2>
+      <p class="sechead__sub">Preço, prazo, escopo e manutenção — respondido aqui, para você não precisar perguntar.</p>
+    </header>
+    <ul class="faqs" id="faqList"><!--build:faq-->
+  <li class="faq reveal">
+    <details>
+      <summary><span>Quanto custa um site com você?</span><i aria-hidden="true"></i></summary>
+      <div class="faq__a"><p>Depende do escopo, e o preço é fechado antes de começar — nada de orçamento por hora que surpreende no fim. Uma landing page, um site institucional com blog e um sistema web têm faixas diferentes, definidas depois de uma conversa de descoberta. Conte o que a sua empresa faz e eu respondo com um número e um prazo, sem compromisso.</p></div>
+    </details>
+  </li>
+  <li class="faq reveal">
+    <details>
+      <summary><span>Qual é o prazo médio de entrega?</span><i aria-hidden="true"></i></summary>
+      <div class="faq__a"><p>Uma landing page leva de uma a duas semanas. Um site institucional completo, de três a cinco semanas. Sistemas e integrações variam conforme o que precisa ser conectado. O prazo é acordado na proposta e acompanhado por etapas — descoberta, design, desenvolvimento e lançamento.</p></div>
+    </details>
+  </li>
+  <li class="faq reveal">
+    <details>
+      <summary><span>Você atende remotamente?</span><i aria-hidden="true"></i></summary>
+      <div class="faq__a"><p>Sim. Atendo remotamente em todo o Brasil e no exterior, com reuniões por vídeo, entregas versionadas e acompanhamento por e-mail ou mensagem.</p></div>
+    </details>
+  </li>
+  <li class="faq reveal">
+    <details>
+      <summary><span>O que exatamente está incluso na entrega?</span><i aria-hidden="true"></i></summary>
+      <div class="faq__a"><p>Design da interface com protótipo navegável, desenvolvimento do site, SEO técnico, otimização de performance, publicação no ar e acompanhamento pós-lançamento. Como design e código ficam com a mesma pessoa, você não precisa mediar uma conversa entre designer e programador.</p></div>
+    </details>
+  </li>
+  <li class="faq reveal">
+    <details>
+      <summary><span>Você faz manutenção depois que o site entra no ar?</span><i aria-hidden="true"></i></summary>
+      <div class="faq__a"><p>Faço. Depois do lançamento existe acompanhamento para ajustes, e manutenção contínua pode ser contratada à parte. O código é entregue versionado em Git, então outro desenvolvedor consegue continuar o trabalho quando você quiser.</p></div>
+    </details>
+  </li>
+  <li class="faq reveal">
+    <details>
+      <summary><span>Quais tecnologias você usa?</span><i aria-hidden="true"></i></summary>
+      <div class="faq__a"><p>No front-end, React, Next.js, Vue.js, TypeScript e Tailwind CSS, além de HTML, CSS e JavaScript puros quando o projeto pede um site leve. No back-end, Node.js, PHP e PostgreSQL. Em design, Figma, Photoshop e Illustrator. A escolha vem do problema, não da moda.</p></div>
+    </details>
+  </li>
+  <li class="faq reveal">
+    <details>
+      <summary><span>O site vai aparecer no Google?</span><i aria-hidden="true"></i></summary>
+      <div class="faq__a"><p>SEO técnico entra desde a primeira linha de código: HTML semântico, dados estruturados, imagens otimizadas, Core Web Vitals e arquitetura de conteúdo. Isso cria a base para ranquear. A posição também depende de concorrência e de conteúdo publicado ao longo do tempo, por isso não prometo primeira página.</p></div>
+    </details>
+  </li><!--/build:faq--></ul>
+  </div>
+</section>
+
+<!-- ───────────────────────── Contato ───────────────────────── -->
+<section class="section section--contact" id="contato">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="sechead__tag">08 — Contato</p>
+      <h2 class="sechead__title">Vamos tirar o seu projeto do papel.</h2>
+      <p class="sechead__sub"><!--build:contactsub-->Respondo em até 24 horas. Se for urgente, me chame direto no WhatsApp.<!--/build:contactsub--></p>
+    </header>
+
+    <div class="contact">
+      <form class="contact__form reveal" id="contactForm" novalidate>
+        <div class="field">
+          <label for="f-name">Seu nome</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Como devo te chamar?">
+          <span class="field__err" data-for="f-name"></span>
+        </div>
+        <div class="field">
+          <label for="f-email">E-mail</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="voce@exemplo.com">
+          <span class="field__err" data-for="f-email"></span>
+        </div>
+        <div class="field">
+          <label for="f-subject">Tipo de projeto</label>
+          <select id="f-subject" name="subject">
+            <option>Site institucional ou landing page</option>
+            <option>Loja virtual / e-commerce</option>
+            <option>Sistema web, API ou integração</option>
+            <option>Identidade visual e design</option>
+            <option>SEO, performance ou manutenção</option>
+            <option>Outro assunto</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Sobre o projeto</label>
+          <textarea id="f-msg" name="message" rows="5" required placeholder="O que a sua empresa faz, o que você precisa e para quando."></textarea>
+          <span class="field__err" data-for="f-msg"></span>
+        </div>
+        <button class="btn btn--primary btn--block magnetic" type="submit">
+          Enviar mensagem
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+        </button>
+        <p class="contact__note" id="formNote" role="status"></p>
+      </form>
+
+      <aside class="contact__side reveal"><!--build:contact-->
+        <a class="contact__card magnetic" href="https://wa.me/5511900000000?text=Ol%C3%A1%2C%20vim%20pelo%20seu%20portf%C3%B3lio." target="_blank" rel="noopener">
+          <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.1-6.3L20 4l-1 3.2A7.9 7.9 0 0 1 20 12Z"/><path d="M8.5 9.5c0 4 2 6 6 6l1.5-1.5-2-1.5-1 1c-1-.4-2.1-1.5-2.5-2.5l1-1-1.5-2L8.5 9.5Z"/></svg></span>
+          <span><strong>WhatsApp</strong><em>(11) 90000-0000</em></span>
+        </a>
+        <a class="contact__card magnetic" href="mailto:contato@exemplo.com">
+          <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+          <span><strong>E-mail</strong><em>contato@exemplo.com</em></span>
+        </a>
+        <a class="contact__card magnetic" href="https://www.linkedin.com/in/seu-perfil" target="_blank" rel="noopener">
+          <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v7M7.5 7.2v.1M11.5 17v-4a2.5 2.5 0 0 1 5 0v4"/></svg></span>
+          <span><strong>LinkedIn</strong><em>/in/seu-perfil</em></span>
+        </a>
+        <a class="contact__card magnetic" href="https://github.com/seu-usuario" target="_blank" rel="noopener">
+          <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2.2-6-2.7m12 5.4v-3.4c0-1 .1-1.4-.5-2 2.3-.2 4.5-1.1 4.5-5a3.9 3.9 0 0 0-1.1-2.7 3.6 3.6 0 0 0-.1-2.7s-.9-.3-2.9 1.1a10 10 0 0 0-5.2 0C7.7 4.6 6.8 4.9 6.8 4.9a3.6 3.6 0 0 0-.1 2.7A3.9 3.9 0 0 0 5.6 10.3c0 3.9 2.2 4.8 4.5 5-.4.4-.5.9-.5 1.5v4.9"/></svg></span>
+          <span><strong>GitHub</strong><em>/seu-usuario</em></span>
+        </a>
+
+        <div class="contact__box">
+          <p><strong>Atendimento</strong></p>
+          <p>Cidade Exemplo — UF, Brasil<br>Projetos remotos em todo o Brasil e no exterior<br>Português · Inglês</p>
+        </div>
+      <!--/build:contact--></aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot"><!--build:footer-->
+  <div class="wrap foot__in">
+    <p class="foot__brand"><span aria-hidden="true">SN</span> Seu Nome</p>
+    <p class="foot__line">Construindo produtos digitais, uma linha de código por vez.</p>
+    <p class="foot__copy">© <span id="year">2026</span> Seu Nome Completo · Todos os direitos reservados</p>
+  </div>
+<!--/build:footer--></footer>
+
+<!-- ───────────────────────── Modal de projeto ───────────────────────── -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <article class="modal__panel">
+    <button class="modal__close" data-close aria-label="Fechar projeto">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal__scroll" id="modalScroll"></div>
+  </article>
+</div>
+
+<noscript>
+  <style>.preloader,.orbit{display:none!important}.grid{display:grid!important}</style>
+</noscript>
+
+<script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>

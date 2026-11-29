@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>OG</title>
+<!-- Fonte da imagem de compartilhamento (1200×630). Os textos e a cor vêm de
+     BRAND em assets/js/data.pt.js; veja o README para gerar o PNG. -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--a:#7c5cff;--a-hi:#9c84ff;--a-lo:#5b3df0}
+  body{background:#222;display:grid;place-items:center;min-height:100vh}
+  #card{
+    position:relative; width:1200px; height:630px; overflow:hidden;
+    background:#08090b; color:#f4f4f6; font-family:'Space Grotesk',sans-serif;
+    display:flex; flex-direction:column; justify-content:space-between;
+    padding:76px 80px;
+  }
+  #card::before{
+    content:''; position:absolute; inset:0;
+    background:
+      radial-gradient(620px 620px at 88% 10%, color-mix(in srgb, var(--a) 30%, transparent), transparent 62%),
+      radial-gradient(520px 520px at 6% 96%, color-mix(in srgb, var(--a) 12%, transparent), transparent 64%);
+  }
+  #card::after{
+    content:''; position:absolute; inset:0; opacity:.5;
+    background-image:
+      linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:76px 76px;
+    -webkit-mask-image:radial-gradient(76% 70% at 60% 30%, #000 20%, transparent 92%);
+  }
+  .row{position:relative;display:flex;align-items:center;gap:20px}
+  .logo{
+    width:66px;height:66px;border-radius:19px;background:var(--a);color:#fff;
+    display:grid;place-items:center;font-weight:700;font-size:24px;letter-spacing:-.04em;
+    box-shadow:0 12px 40px -12px color-mix(in srgb, var(--a) 90%, transparent);
+  }
+  .who b{display:block;font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+  .who span{
+    display:block;font-family:'JetBrains Mono',monospace;font-size:13px;
+    letter-spacing:.16em;text-transform:uppercase;color:#7c7e87;margin-top:5px
+  }
+  h1{
+    position:relative;font-size:74px;line-height:1.05;letter-spacing:-.045em;
+    font-weight:700;max-width:16ch
+  }
+  h1 em{font-style:normal;color:var(--a-hi)}
+  .foot{position:relative;display:flex;align-items:center;justify-content:space-between;gap:30px}
+  .tags{display:flex;gap:9px;flex-wrap:wrap}
+  .tags li{
+    list-style:none;font-family:'JetBrains Mono',monospace;font-size:14px;
+    padding:9px 16px;border:1px solid rgba(255,255,255,.15);border-radius:999px;color:#b2b3b9
+  }
+  .site{font-family:'JetBrains Mono',monospace;font-size:16px;color:#7c7e87;letter-spacing:.04em}
+  .rule{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--a-lo),var(--a) 55%,var(--a-hi))}
+</style>
+</head>
+<body>
+<div id="card">
+  <div class="row">
+    <div class="logo" id="initials"></div>
+    <div class="who"><b id="name"></b><span id="role"></span></div>
+  </div>
+
+  <h1 id="title"></h1>
+
+  <div class="foot">
+    <ul class="tags">
+      <li>Sites</li><li>Sistemas</li><li>Identidade visual</li><li>SEO técnico</li>
+    </ul>
+    <span class="site" id="site"></span>
+  </div>
+  <div class="rule"></div>
+</div>
+<script type="module">
+  import { BRAND } from './assets/js/data.pt.js';
+  const $ = (id) => document.getElementById(id);
+  $('initials').textContent = BRAND.initials;
+  $('name').textContent = BRAND.name;
+  $('role').textContent = BRAND.role;
+  $('title').innerHTML = BRAND.heroTitle.join(' ');
+  $('site').textContent = BRAND.siteUrl.replace(/^https?:\/\//, '');
+  const r = document.documentElement.style;
+  r.setProperty('--a', BRAND.colors.accent);
+  r.setProperty('--a-hi', BRAND.colors.accentHi);
+  r.setProperty('--a-lo', BRAND.colors.accentLo);
+</script>
+</body>
+</html>

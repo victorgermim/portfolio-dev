@@ -1,0 +1,69 @@
+# Seu Nome
+
+> Desenvolvedor Web e Designer em Cidade Exemplo, UF, Brasil. Construindo produtos digitais, uma linha de código por vez.
+
+Comecei pelo design, passei por marketing e hoje trabalho como desenvolvedor full-stack. Esse caminho me deu uma vantagem simples: eu entendo o objetivo de negócio antes de abrir o editor de layout, e entendo a consequência técnica antes de aprovar uma tela.
+
+Na prática, isso significa um único interlocutor do briefing ao deploy — identidade visual, interface, código, performance e busca orgânica tratados como partes da mesma decisão.
+
+- E-mail: contato@exemplo.com
+- WhatsApp: (11) 90000-0000
+- LinkedIn: https://www.linkedin.com/in/seu-perfil
+- GitHub: https://github.com/seu-usuario
+
+## Serviços
+
+- **Sites e Landing Pages**: Sites institucionais e páginas de conversão construídos do zero, rápidos, responsivos e prontos para ranquear. Inclui: Design sob medida; Responsivo de verdade; Copy orientada a conversão; Painel ou CMS opcional.
+- **Sistemas e Integrações**: Aplicações web, APIs e automações que conectam o site ao que já roda dentro da empresa. Inclui: APIs REST; Integrações com CRM e ERP; Automações e disparos; Painéis e dashboards.
+- **Identidade Visual e UI**: Marca, sistema visual e interface desenhados juntos, para o site parecer a mesma empresa do cartão de visita. Inclui: Logotipo e manual de marca; Design system; Peças para redes sociais; Protótipo navegável.
+- **SEO e Performance**: Diagnóstico técnico e otimização para o site carregar rápido e aparecer para quem está procurando. Inclui: Auditoria técnica de SEO; Core Web Vitals; Estrutura de conteúdo; Analytics e eventos.
+
+## Processo
+
+01. **Descoberta** — Entendo o negócio, o público e a única ação que o site precisa provocar. Sem isso, design vira decoração.
+02. **Design** — Estrutura, identidade e protótipo navegável. Você aprova vendo, não imaginando.
+03. **Desenvolvimento** — Código limpo, responsivo e rápido, com SEO técnico e acessibilidade desde a primeira linha.
+04. **Lançamento** — Publicação, medição, ajustes e acompanhamento. O site entra no ar preparado para evoluir.
+
+## Projetos de desenvolvimento web
+
+- [Loja Exemplo](https://exemplo.com/pt/projetos/loja-exemplo/): Site institucional com catálogo e pedido de orçamento para uma loja fictícia. No ar em https://exemplo.com.
+- [Painel Exemplo](https://exemplo.com/pt/projetos/painel-exemplo/): Aplicação web com área logada, cadastro em etapas e painel de indicadores.
+
+## Projetos de design
+
+- [Marca Exemplo](https://exemplo.com/pt/projetos/marca-exemplo/): Identidade visual e kit para redes sociais de uma marca fictícia.
+
+## Perguntas frequentes
+
+### Quanto custa um site com você?
+
+Depende do escopo, e o preço é fechado antes de começar — nada de orçamento por hora que surpreende no fim. Uma landing page, um site institucional com blog e um sistema web têm faixas diferentes, definidas depois de uma conversa de descoberta. Conte o que a sua empresa faz e eu respondo com um número e um prazo, sem compromisso.
+
+### Qual é o prazo médio de entrega?
+
+Uma landing page leva de uma a duas semanas. Um site institucional completo, de três a cinco semanas. Sistemas e integrações variam conforme o que precisa ser conectado. O prazo é acordado na proposta e acompanhado por etapas — descoberta, design, desenvolvimento e lançamento.
+
+### Você atende remotamente?
+
+Sim. Atendo remotamente em todo o Brasil e no exterior, com reuniões por vídeo, entregas versionadas e acompanhamento por e-mail ou mensagem.
+
+### O que exatamente está incluso na entrega?
+
+Design da interface com protótipo navegável, desenvolvimento do site, SEO técnico, otimização de performance, publicação no ar e acompanhamento pós-lançamento. Como design e código ficam com a mesma pessoa, você não precisa mediar uma conversa entre designer e programador.
+
+### Você faz manutenção depois que o site entra no ar?
+
+Faço. Depois do lançamento existe acompanhamento para ajustes, e manutenção contínua pode ser contratada à parte. O código é entregue versionado em Git, então outro desenvolvedor consegue continuar o trabalho quando você quiser.
+
+### Quais tecnologias você usa?
+
+No front-end, React, Next.js, Vue.js, TypeScript e Tailwind CSS, além de HTML, CSS e JavaScript puros quando o projeto pede um site leve. No back-end, Node.js, PHP e PostgreSQL. Em design, Figma, Photoshop e Illustrator. A escolha vem do problema, não da moda.
+
+### O site vai aparecer no Google?
+
+SEO técnico entra desde a primeira linha de código: HTML semântico, dados estruturados, imagens otimizadas, Core Web Vitals e arquitetura de conteúdo. Isso cria a base para ranquear. A posição também depende de concorrência e de conteúdo publicado ao longo do tempo, por isso não prometo primeira página.
+
+## Páginas
+
+- [Portfólio em português](https://exemplo.com/pt/)

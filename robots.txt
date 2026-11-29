@@ -1,0 +1,34 @@
+# Seu Nome — https://exemplo.com
+# Gerado por tools/build.mjs. Não editar à mão.
+
+User-agent: *
+Allow: /
+
+# Robôs de motores de resposta: liberados de propósito. Aparecer nas respostas
+# de assistentes de IA vale mais aqui do que proteger conteúdo que já é
+# público por definição — isto é um portfólio.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://exemplo.com/sitemap.xml

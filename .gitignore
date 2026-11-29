@@ -1,0 +1,7 @@
+.gemini/
+.claude/
+node_modules/
+.env
+_og-tmp.html
+.DS_Store
+Thumbs.db
